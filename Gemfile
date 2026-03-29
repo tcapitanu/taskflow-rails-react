@@ -6,7 +6,7 @@ ruby "3.4.8"
 # Core
 gem "rails", "~> 8.1.2"
 gem "pg", "~> 1.1"
-gem "puma", "~> 6.0"
+gem "puma", "~> 7.2"
 gem "bootsnap", require: false
 
 # API
